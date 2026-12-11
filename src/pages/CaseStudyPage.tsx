@@ -22,7 +22,7 @@ const studies: Record<string, Study> = {
     FR: {
       role: 'Conception & développement fullstack',
       context:
-        'Le suivi du parc IT, des demandes et des dépenses mobilise plusieurs équipes et validations. Neemba Tracker rassemble ces opérations dans une application métier unique.',
+        'Le suivi du parc IT, des demandes et des dépenses mobilise plusieurs équipes et validations. Tracker rassemble ces opérations dans une application métier unique.',
       steps: [
         'Modéliser les équipements, les utilisateurs, les emplacements et les états du parc.',
         'Construire les parcours d’affectation, de retour et d’approbation avec des droits par rôle.',
@@ -37,7 +37,7 @@ const studies: Record<string, Study> = {
     EN: {
       role: 'Fullstack design & development',
       context:
-        'IT assets, requests and spending involve several teams and approvals. Neemba Tracker brings these operations together in one business application.',
+        'IT assets, requests and spending involve several teams and approvals. Tracker brings these operations together in one business application.',
       steps: [
         'Model assets, users, locations and equipment states.',
         'Build assignment, return and approval journeys with role-based access.',
@@ -88,7 +88,7 @@ const studies: Record<string, Study> = {
     FR: {
       role: 'Projet de stage académique',
       context:
-        'Donner à l’équipe IT de Neemba Togo une vue centralisée des événements de sécurité du parc, pour faciliter la détection et l’analyse des incidents.',
+        'Donner à l’équipe IT une vue centralisée des événements de sécurité du parc, pour faciliter la détection et l’analyse des incidents.',
       steps: [
         'Cartographier les équipements et les événements à surveiller.',
         'Installer et configurer le manager Wazuh sur Linux.',
@@ -101,7 +101,7 @@ const studies: Record<string, Study> = {
     EN: {
       role: 'Academic internship project',
       context:
-        'Give Neemba Togo’s IT team a central view of endpoint security events to support incident detection and investigation.',
+        'Give the IT team a central view of endpoint security events to support incident detection and investigation.',
       steps: [
         'Map the devices and events to monitor.',
         'Install and configure the Wazuh manager on Linux.',
@@ -117,7 +117,7 @@ const studies: Record<string, Study> = {
     FR: {
       role: 'Coordination de migration',
       context:
-        'Accompagner la portabilité du réseau mobile professionnel de Neemba Togo, de MOOV vers Togocom, avec une attention particulière à la continuité des communications.',
+        'Accompagner la portabilité du réseau mobile professionnel, de MOOV vers Togocom, avec une attention particulière à la continuité des communications.',
       steps: [
         'Recenser les lignes mobiles et leurs dépendances.',
         'Coordonner le calendrier de migration avec les opérateurs.',
@@ -130,7 +130,7 @@ const studies: Record<string, Study> = {
     EN: {
       role: 'Migration coordination',
       context:
-        'Support the portability of Neemba Togo’s business mobile network from MOOV to Togocom, with particular attention to communication continuity.',
+        'Support the portability of the business mobile network from MOOV to Togocom, with particular attention to communication continuity.',
       steps: [
         'Inventory mobile lines and their dependencies.',
         'Coordinate the migration schedule with the operators.',

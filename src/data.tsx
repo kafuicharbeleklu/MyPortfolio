@@ -178,7 +178,7 @@ export const getTimelineData = (lang: Language) => [
       lang === 'FR'
         ? 'Administrateur Digital Workplace & Infrastructure'
         : 'Digital Workplace & Infrastructure Administrator',
-    company: 'Neemba Togo',
+    company: lang === 'FR' ? 'Concessionnaire Caterpillar' : 'Caterpillar dealer',
     desc:
       lang === 'FR'
         ? 'Préparation du budget IT, pilotage de la portabilité réseau mobile, supervision VSAT, support N2/N3 et optimisation des usages grâce à l’automatisation et à l’IA.'
@@ -190,7 +190,7 @@ export const getTimelineData = (lang: Language) => [
     date: formatTimelineRange('2023-05', '2023-08', lang),
     duration: formatTimelineDuration('2023-05', '2023-08', lang),
     title: lang === 'FR' ? 'Technicien informatique (stage)' : 'IT Technician (Internship)',
-    company: 'Neemba Togo',
+    company: lang === 'FR' ? 'Concessionnaire Caterpillar' : 'Caterpillar dealer',
     desc:
       lang === 'FR'
         ? 'Maintenance du parc informatique et surveillance continue des performances réseau.'

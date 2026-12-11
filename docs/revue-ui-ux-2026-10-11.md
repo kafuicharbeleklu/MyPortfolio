@@ -38,7 +38,7 @@ Les consignes du dépôt indiquent une direction sans photos ni montants financi
 
 **Proposition :** conserver l’accroche et placer une phrase concrète à proximité : « J’administre les systèmes, sécurise les réseaux et automatise les opérations IT. » Donner à « Voir mes réalisations » une place immédiatement visible, avec le CV comme deuxième action et le contact en accès permanent.
 
-Ajouter une ligne factuelle courte issue du contenu existant, par exemple « Neemba Togo · Active Directory · SIEM/XDR Wazuh · Lomé ». Ne pas inventer de disponibilité, de chiffre d’impact ou de périmètre.
+Ajouter une ligne factuelle courte issue du contenu existant, par exemple « Active Directory · SIEM/XDR Wazuh · Lomé ». Ne pas inventer de disponibilité, de chiffre d’impact ou de périmètre.
 
 **À vérifier :** à 390 × 844 et 1440 × 900, un visiteur doit identifier métier, domaine et action principale sans attendre la fin de l’animation.
 

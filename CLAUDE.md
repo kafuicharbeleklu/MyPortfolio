@@ -82,7 +82,7 @@ npm run preview      # serve dist/ locally
 - Project cards carry no status labels (the user removed "en cours", "MVP", "Livré"); names are
   exactly "Tracker" and "SmartProcure"; the lab works carry the years the user gave (api-python 2022, nextcloud,
   mail-server, pfsense and irc 2023, openvpn-mfa 2024). The Power BI dashboards (it-filiales,
-  azure-infra, rh-groupe, finance-guinee, academy), neemba-reports and biasa-immo have written
+  azure-infra, rh-groupe, finance-guinee, academy), reports and biasa-immo have written
   studies in `studies.ts` drawn from the user's work folder `C:UsersekluDownloadsI` (readable
   only after `/add-dir`; never open its `BIDC` folders).
 - Phones (the `@media (max-width: 860px)` and `520px` blocks at the end of site.css, before the

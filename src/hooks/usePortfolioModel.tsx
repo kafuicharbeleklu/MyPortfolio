@@ -143,8 +143,8 @@ const structuredProjectConfigs: Record<string, StructuredProjectConfig> = {
   wisignal: {
     dataPath: 'projects/wisignal/projects_data.json',
     client: {
-      FR: 'Neemba CAT Togo',
-      EN: 'Neemba CAT Togo',
+      FR: 'Concessionnaire Caterpillar',
+      EN: 'Caterpillar dealer',
     },
     role: {
       FR: 'Conception produit et logique de simulation radio',
@@ -428,12 +428,12 @@ const projectCatalog: ProjectCardData[] = [
       EN: 'Wazuh SIEM / XDR Deployment',
     },
     companyLine: {
-      FR: 'Neemba Togo · 2023-2024',
-      EN: 'Neemba Togo · 2023-2024',
+      FR: '2023-2024',
+      EN: '2023-2024',
     },
     desc: {
-      FR: "Projet de stage académique chez Neemba Togo : déploiement de Wazuh pour centraliser les événements de sécurité et configurer la détection.",
-      EN: 'Academic internship project at Neemba Togo: Wazuh deployment for centralised security events and detection rules.',
+      FR: 'Projet de stage académique : déploiement de Wazuh pour centraliser les événements de sécurité et configurer la détection.',
+      EN: 'Academic internship project: Wazuh deployment for centralised security events and detection rules.',
     },
     category: {
       FR: 'Cybersécurité',
@@ -458,8 +458,8 @@ const projectCatalog: ProjectCardData[] = [
       EN: 'MOOV → Togocom Portability',
     },
     companyLine: {
-      FR: 'Neemba Togo · 2024',
-      EN: 'Neemba Togo · 2024',
+      FR: '2024',
+      EN: '2024',
     },
     desc: {
       FR: 'Migration complète du réseau mobile avec supervision VSAT et continuité de service.',
@@ -545,8 +545,8 @@ const projectCatalog: ProjectCardData[] = [
       EN: 'Azure Cloud Infrastructure Deployment',
     },
     companyLine: {
-      FR: 'Neemba Togo · 2023',
-      EN: 'Neemba Togo · 2023',
+      FR: '2023',
+      EN: '2023',
     },
     desc: {
       FR: "Mise en place d'une architecture hybride avec Azure AD et synchronisation locale.",
@@ -839,8 +839,8 @@ const usePortfolioModel = () => {
         EN: 'Wi-Fi coverage simulator',
       },
       companyLine: {
-        FR: 'Neemba CAT Togo · Simulation reseau',
-        EN: 'Neemba CAT Togo · Network simulation',
+        FR: 'Simulation reseau',
+        EN: 'Network simulation',
       },
       desc: {
         FR: 'Application web autonome pour placer des bornes, modeliser les murs et visualiser une heatmap RSSI sur plan.',
@@ -925,8 +925,8 @@ const usePortfolioModel = () => {
       id: 'tracker',
       sortDate: 202603190814,
       title: {
-        FR: 'Neemba Tracker',
-        EN: 'Neemba Tracker',
+        FR: 'Tracker',
+        EN: 'Tracker',
       },
       companyLine: {
         FR: 'Parc IT · audits · depenses',

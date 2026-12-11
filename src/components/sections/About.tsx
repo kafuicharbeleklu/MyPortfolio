@@ -42,8 +42,8 @@ export default function About({ lang, onReadMore }: { lang: Language; onReadMore
           <div className="studio-about-copy">
             <p>
               {fr
-                ? 'Je suis Charbel, professionnel de l’IT basé à Lomé. Chez Neemba Togo, je fais le lien entre les besoins du terrain et les solutions techniques : infrastructure, support, cybersécurité et outils métier.'
-                : 'I’m Charbel, an IT professional based in Lomé. At Neemba Togo, I connect operational needs with technical solutions: infrastructure, support, cybersecurity, and business tools.'}
+                ? 'Je suis Charbel, professionnel de l’IT basé à Lomé. Je fais le lien entre les besoins du terrain et les solutions techniques : infrastructure, support, cybersécurité et outils métier.'
+                : 'I’m Charbel, an IT professional based in Lomé. I connect operational needs with technical solutions: infrastructure, support, cybersecurity, and business tools.'}
             </p>
             <p>
               {fr

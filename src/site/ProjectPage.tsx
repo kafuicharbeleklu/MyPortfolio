@@ -203,10 +203,12 @@ function ProjectPage({ lang, id }: ProjectPageProps) {
         </div>
 
         <dl className="sm-facts sm-fall is-quick" style={{ animationDelay: '0.3s' }}>
-          <div>
-            <dt className="sm-cap sm-muted">{detailUi.context[lang]}</dt>
-            <dd>{project.org[lang]}</dd>
-          </div>
+          {project.org && (
+            <div>
+              <dt className="sm-cap sm-muted">{detailUi.context[lang]}</dt>
+              <dd>{project.org[lang]}</dd>
+            </div>
+          )}
           {role && (
             <div>
               <dt className="sm-cap sm-muted">{detailUi.role[lang]}</dt>

@@ -1,16 +1,16 @@
 # Repository Guidelines
 
 ## Project Structure & Module Organization
-`wifi_simulator_neemba_v8.html` is the only executable artifact. It contains the UI markup, inline CSS, simulation logic, scenario handling, plan upload/calibration, and PDF export in one file. `passation_wifi_neemba.pdf` and `passation_wifi_neemba.docx` are reference handoff documents.
+`wifi_simulator_v8.html` is the only executable artifact. It contains the UI markup, inline CSS, simulation logic, scenario handling, plan upload/calibration, and PDF export in one file. `passation_wifi.pdf` and `passation_wifi.docx` are reference handoff documents.
 
 There is no `src/`, `tests/`, or `assets/` directory yet. If the simulator grows, split styles, scripts, and assets before adding large features.
 
 ## Build, Test, and Development Commands
 Use simple browser-based workflows:
 
-- `Start-Process .\wifi_simulator_neemba_v8.html` opens the simulator in the default browser.
+- `Start-Process .\wifi_simulator_v8.html` opens the simulator in the default browser.
 - `python -m http.server 8000` serves the folder locally when `file://` testing is unreliable.
-- Open `http://localhost:8000/wifi_simulator_neemba_v8.html` after starting the local server.
+- Open `http://localhost:8000/wifi_simulator_v8.html` after starting the local server.
 
 There is no build or package step in the current repository.
 

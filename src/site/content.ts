@@ -139,8 +139,8 @@ export const ui = {
     EN: ['Infrastructure', 'reliable', 'and secure'],
   } satisfies Record<Language, [string, string, string]>,
   posterNote: {
-    FR: 'Je suis EKLU Kafui Charbel, technicien informatique chez Neemba Togo. J’administre les systèmes et les réseaux, et je veille à leur sécurité.',
-    EN: 'I’m Kafui Charbel EKLU, an IT technician at Neemba Togo. I administer systems and networks, and look after their security.',
+    FR: 'Je suis EKLU Kafui Charbel, technicien informatique. J’administre les systèmes et les réseaux, et je veille à leur sécurité.',
+    EN: 'I’m Kafui Charbel EKLU, an IT technician. I administer systems and networks, and look after their security.',
   },
   // the door out of the poster: stacked labels above the Lomé clock
   /** the first poster word on a phone, cut once so that it can fill the width */
@@ -164,12 +164,12 @@ export const ui = {
   } satisfies Record<Language, [string, string, string]>,
   profile: {
     FR: [
-      'Depuis mai 2023, je travaille chez Neemba Togo, concessionnaire Caterpillar. Je gère l’infrastructure informatique et j’accompagne les utilisateurs. Mon projet de stage académique chez Neemba Togo portait sur le déploiement de Wazuh pour centraliser la surveillance de sécurité.',
+      'Depuis mai 2023, je travaille chez un concessionnaire Caterpillar. Je gère l’infrastructure informatique et j’accompagne les utilisateurs. Mon projet de stage académique portait sur le déploiement de Wazuh pour centraliser la surveillance de sécurité.',
       'Je m’occupe aussi du budget IT, des fournisseurs et du parc informatique. Avec Power BI et mes outils internes, je facilite le suivi et les tâches du quotidien. Je fais le lien avec la DSI groupe et j’encadre une stagiaire.',
       'Titulaire d’un Master en Réseaux et Systèmes d’Information, je souhaite évoluer vers la gouvernance et la cybersécurité. Mon mémoire portait sur l’intégration de l’IA à un SIEM : un sujet que je prolonge dans mes projets personnels.',
     ],
     EN: [
-      'Since May 2023, I’ve worked at Neemba Togo, a Caterpillar dealer. I manage the IT infrastructure and support users. My academic internship project at Neemba Togo focused on deploying Wazuh to centralise security monitoring.',
+      'Since May 2023, I’ve worked at a Caterpillar dealer. I manage the IT infrastructure and support users. My academic internship project focused on deploying Wazuh to centralise security monitoring.',
       'I oversee the IT budget, vendors and assets. Through Power BI and internal tools, I make reporting and everyday tasks easier. I liaise with group IT and supervise an intern.',
       'I hold a Master’s in Networks and Information Systems and want to develop my career in IT governance and cybersecurity. My thesis explored integrating AI into a SIEM, a topic I continue to explore through personal projects.',
     ],
@@ -259,8 +259,8 @@ export const measurements: { label: LS; value: LS }[] = [
   {
     label: { FR: 'En poste', EN: 'Current' },
     value: {
-      FR: 'Neemba Togo (concessionnaire Caterpillar), depuis mai 2023',
-      EN: 'Neemba Togo (Caterpillar dealer), since May 2023',
+      FR: 'Concessionnaire Caterpillar, depuis mai 2023',
+      EN: 'Caterpillar dealer, since May 2023',
     },
   },
   {
@@ -338,8 +338,8 @@ export const skills: { title: LS; desc: LS; tags: string[] }[] = [
   {
     title: { FR: 'Cybersécurité', EN: 'Cybersecurity' },
     desc: {
-      FR: 'J’ai déployé Wazuh dans le cadre de mon stage académique chez Neemba Togo. Mes compétences couvrent aussi les accès, les pare-feu et les sauvegardes, avec une formation à ISO 27001 et à l’analyse des risques.',
-      EN: 'I deployed Wazuh during my academic internship at Neemba Togo. My skills also cover access, firewalls and backups, with training in ISO 27001 and risk analysis.',
+      FR: 'J’ai déployé Wazuh dans le cadre de mon stage académique. Mes compétences couvrent aussi les accès, les pare-feu et les sauvegardes, avec une formation à ISO 27001 et à l’analyse des risques.',
+      EN: 'I deployed Wazuh during my academic internship. My skills also cover access, firewalls and backups, with training in ISO 27001 and risk analysis.',
     },
     tags: ['Wazuh', 'SIEM / XDR', 'Veeam', 'ISO 27001'],
   },
@@ -388,7 +388,7 @@ export const skills: { title: LS; desc: LS; tags: string[] }[] = [
 export type CaseStudy = {
   id: string;
   title: LS;
-  org: string;
+  org?: string;
   context: LS;
   steps: Record<Language, string[]>;
   result: LS;
@@ -398,10 +398,9 @@ export const featuredCases: CaseStudy[] = [
   {
     id: 'siem',
     title: { FR: 'Wazuh · stage académique', EN: 'Wazuh · academic internship' },
-    org: 'Neemba Togo',
     context: {
-      FR: 'Dans le cadre de mon stage académique chez Neemba Togo, j’ai travaillé sur la centralisation des événements de sécurité avec Wazuh.',
-      EN: 'During my academic internship at Neemba Togo, I worked on centralising security events with Wazuh.',
+      FR: 'Dans le cadre de mon stage académique, j’ai travaillé sur la centralisation des événements de sécurité avec Wazuh.',
+      EN: 'During my academic internship, I worked on centralising security events with Wazuh.',
     },
     steps: {
       FR: [
@@ -425,7 +424,6 @@ export const featuredCases: CaseStudy[] = [
   {
     id: 'moov',
     title: { FR: 'Portabilité Moov → Togocom', EN: 'Moov → Togocom porting' },
-    org: 'Neemba Togo',
     context: {
       FR: 'Je devais coordonner le changement d’opérateur de la flotte mobile en préservant les communications de l’entreprise.',
       EN: 'I needed to coordinate the mobile fleet’s operator change while maintaining business communications.',
@@ -484,8 +482,8 @@ export const jobs: { start: string; end: string | null; title: LS; org: LS; desc
     end: null,
     title: { FR: 'Technicien informatique', EN: 'IT Technician' },
     org: {
-      FR: 'Neemba Togo (ex-Togo Équipements) · concessionnaire Caterpillar',
-      EN: 'Neemba Togo (formerly Togo Équipements) · Caterpillar dealer',
+      FR: 'Concessionnaire Caterpillar',
+      EN: 'Caterpillar dealer',
     },
     desc: {
       FR: 'Je gère les systèmes, le réseau et la sécurité de la filiale. Je suis également le budget IT, les fournisseurs et le reporting Power BI. Je coordonne les sujets infrastructure avec la DSI groupe, assure le support N2/N3 et encadre une stagiaire.',
@@ -604,7 +602,7 @@ export const projects: {
   /** year of delivery, or of the latest work for a project still in progress */
   year: number;
   title: LS;
-  org: LS;
+  org?: LS;
   category: LS;
   desc: LS;
   tags: string[];
@@ -614,11 +612,11 @@ export const projects: {
     family: 'infra',
     year: 2024,
     title: { FR: 'Déploiement SIEM / XDR Wazuh', EN: 'Wazuh SIEM / XDR deployment' },
-    org: { FR: 'Neemba Togo · stage académique', EN: 'Neemba Togo · academic internship' },
+    org: { FR: 'Stage académique', EN: 'Academic internship' },
     category: { FR: 'Cybersécurité', EN: 'Cybersecurity' },
     desc: {
-      FR: 'Pour mon projet de stage académique chez Neemba Togo, j’ai déployé Wazuh pour centraliser les événements de sécurité et automatiser certaines réponses aux incidents.',
-      EN: 'For my academic internship project at Neemba Togo, I deployed Wazuh to centralise security events and automate selected incident responses.',
+      FR: 'Pour mon projet de stage académique, j’ai déployé Wazuh pour centraliser les événements de sécurité et automatiser certaines réponses aux incidents.',
+      EN: 'For my academic internship project, I deployed Wazuh to centralise security events and automate selected incident responses.',
     },
     tags: ['Wazuh', 'Linux', 'SIEM / XDR'],
   },
@@ -630,7 +628,6 @@ export const projects: {
       FR: 'Portabilité de la flotte mobile, Moov vers Togocom',
       EN: 'Mobile fleet porting, Moov to Togocom',
     },
-    org: same('Neemba Togo'),
     category: { FR: 'Télécom', EN: 'Telecom' },
     desc: {
       FR: 'J’ai coordonné le passage de la flotte mobile de Moov à Togocom, du recensement des lignes au contrôle après la bascule.',
@@ -698,7 +695,6 @@ export const projects: {
     family: 'apps',
     year: 2025,
     title: { FR: 'Simulateur de couverture Wi-Fi', EN: 'Wi-Fi coverage simulator' },
-    org: same('Neemba Togo'),
     category: businessApp,
     desc: {
       FR: 'J’ai conçu un simulateur pour comparer la couverture Wi-Fi sur plan avant de déployer les points d’accès.',
@@ -737,7 +733,7 @@ export const projects: {
     family: 'data',
     year: 2026,
     title: { FR: 'Licences et comptes Microsoft 365', EN: 'Microsoft 365 licences and accounts' },
-    org: { FR: 'Neemba Togo\u00a0· tenant du groupe', EN: 'Neemba Togo\u00a0· group tenant' },
+    org: { FR: 'Tenant du groupe', EN: 'Group tenant' },
     category: dataCat,
     desc: {
       FR: 'Un tableau de bord Power BI qui répond à trois questions\u00a0: a-t-on assez de licences, paie-t-on des licences inutiles, quels comptes faut-il vérifier.',
@@ -889,7 +885,7 @@ export const projects: {
     family: 'data',
     year: 2025,
     title: { FR: 'Tableau de bord IT des filiales', EN: 'IT dashboard of the subsidiaries' },
-    org: { FR: 'DSI du groupe Neemba', EN: 'Neemba group IT' },
+    org: { FR: 'DSI du groupe', EN: 'Group IT' },
     category: dataCat,
     desc: {
       FR: 'Le tableau de bord Power BI qui montre aux directions des filiales l’activité de leur service informatique\u00a0: parc, SIM, incidents et SLA, liaisons Internet, sécurité, budget et projets.',
@@ -903,8 +899,8 @@ export const projects: {
     year: 2026,
     title: { FR: 'Ressources humaines du groupe', EN: 'Group human resources' },
     org: {
-      FR: 'Groupe Neemba\u00a0· onze filiales',
-      EN: 'Neemba group\u00a0· eleven subsidiaries',
+      FR: 'Groupe\u00a0· onze filiales',
+      EN: 'Group\u00a0· eleven subsidiaries',
     },
     category: dataCat,
     desc: {
@@ -917,8 +913,8 @@ export const projects: {
     id: 'finance-guinee',
     family: 'data',
     year: 2026,
-    title: { FR: 'Fiscalité de Neemba Guinée', EN: 'Neemba Guinea tax dashboard' },
-    org: same('Neemba Guinée'),
+    title: { FR: 'Fiscalité de la filiale de Guinée', EN: 'Guinea subsidiary tax dashboard' },
+    org: { FR: 'Guinée', EN: 'Guinea' },
     category: dataCat,
     desc: {
       FR: 'Un tableau de bord Power BI pour la direction financière\u00a0: impôts sur salaires, TVA, retenues à la source, échéances fiscales et risque sur opérations, mois par mois.',
@@ -930,8 +926,8 @@ export const projects: {
     id: 'academy',
     family: 'data',
     year: 2026,
-    title: { FR: 'Formation du groupe, Neemba Academy', EN: 'Group training, Neemba Academy' },
-    org: { FR: 'Neemba Academy\u00a0· douze entités', EN: 'Neemba Academy\u00a0· twelve entities' },
+    title: { FR: 'Formation du groupe', EN: 'Group training' },
+    org: { FR: 'Douze entités', EN: 'Twelve entities' },
     category: dataCat,
     desc: {
       FR: 'La collecte sur listes SharePoint (une par filiale), les scripts PowerShell qui créent le site et le tableau de bord Power BI de pilotage de la formation.',
@@ -940,14 +936,14 @@ export const projects: {
     tags: ['Power BI', 'SharePoint', 'PowerShell'],
   },
   {
-    id: 'neemba-reports',
+    id: 'reports',
     family: 'data',
     year: 2026,
     title: {
-      FR: 'Neemba Reports, rapports logistiques',
-      EN: 'Neemba Reports, logistics reporting',
+      FR: 'Rapports logistiques',
+      EN: 'Logistics reporting',
     },
-    org: { FR: 'Neemba Togo\u00a0· logistique', EN: 'Neemba Togo\u00a0· logistics' },
+    org: { FR: 'Logistique', EN: 'Logistics' },
     category: { FR: 'Automatisation', EN: 'Automation' },
     desc: {
       FR: 'Un outil Python en ligne de commande qui consolide les exports Excel de la logistique et produit les rapports Call & Demande, Stock antériorité et complet.',
@@ -986,13 +982,13 @@ const pdfReport: LS = { FR: 'Rapport PDF', EN: 'PDF report' };
 
 // Projects shown as related at the end of a page (the written studies may name their own).
 export const projectRelated: Record<string, string[]> = {
-  automate: ['azure-infra', 'neemba-reports'],
+  automate: ['azure-infra', 'reports'],
   'azure-infra': ['it-filiales', 'automate'],
   'it-filiales': ['azure-infra', 'rh-groupe'],
   'rh-groupe': ['academy', 'it-filiales'],
   'finance-guinee': ['rh-groupe', 'azure-infra'],
   academy: ['rh-groupe', 'azure-infra'],
-  'neemba-reports': ['automate', 'printtrack'],
+  reports: ['automate', 'printtrack'],
   'biasa-immo': ['tracker', 'biasa'],
   wisignal: ['moov', 'azure-infra'],
   printtrack: ['tracker', 'smartprocure'],

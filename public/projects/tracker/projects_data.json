@@ -1,9 +1,9 @@
 [
   {
-    "title": "Neemba Tracker",
-    "slug": "neemba-tracker",
+    "title": "Tracker",
+    "slug": "tracker",
     "tagline": "Dashboard interne de suivi du parc IT, des audits et des dépenses.",
-    "description": "Je développe Neemba Tracker pour gérer le parc informatique, les affectations, les approbations et les audits. L’application intègre Azure AD, des droits par rôle, des exports PDF/CSV et une API Node.js pour les remontées des machines.",
+    "description": "Je développe Tracker pour gérer le parc informatique, les affectations, les approbations et les audits. L’application intègre Azure AD, des droits par rôle, des exports PDF/CSV et une API Node.js pour les remontées des machines.",
     "category": "Dashboard",
     "status": "En cours",
     "duration": "2 semaines",

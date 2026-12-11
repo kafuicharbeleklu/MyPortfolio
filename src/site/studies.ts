@@ -189,7 +189,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     FR: {
       role: 'Refonte du tableau de bord',
       context:
-        'La direction financière de Neemba Guinée suivait ses impôts et taxes sur cinq pages difficiles à lire.',
+        'La direction financière de la filiale de Guinée suivait ses impôts et taxes sur cinq pages difficiles à lire.',
       steps: [
         'J’ai comparé l’ancienne version visuel par visuel et dressé le plan de corrections.',
         'J’ai regroupé le suivi en trois pages\u00a0: vue d’ensemble, détail des taxes, conformité et risque.',
@@ -203,7 +203,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     EN: {
       role: 'Dashboard rebuild',
       context:
-        'The finance department of Neemba Guinea followed its taxes on five pages that were hard to read.',
+        'The finance department of the Guinea subsidiary followed its taxes on five pages that were hard to read.',
       steps: [
         'I compared the previous version visual by visual and drew up the correction plan.',
         'I grouped the follow-up on three pages: overview, tax detail, compliance and risk.',
@@ -224,7 +224,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     FR: {
       role: 'Architecture de collecte et tableau de bord',
       context:
-        'Neemba Academy voulait piloter la formation des douze entités du groupe sans dépendre de fichiers Excel dispersés.',
+        'L’académie du groupe voulait piloter la formation des douze entités sans dépendre de fichiers Excel dispersés.',
       steps: [
         'J’ai conçu l’architecture\u00a0: un site SharePoint, une liste par filiale avec ses droits, des référentiels communs, Power Query pour consolider.',
         'J’ai écrit les scripts PowerShell qui créent le site, les listes et l’habillage, et un jeu de données de simulation.',
@@ -237,7 +237,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     EN: {
       role: 'Collection architecture and dashboard',
       context:
-        'Neemba Academy wanted to steer the training of the group’s twelve entities without depending on scattered Excel files.',
+        'The group’s academy wanted to steer the training of its twelve entities without depending on scattered Excel files.',
       steps: [
         'I designed the architecture: one SharePoint site, one list per subsidiary with its rights, shared reference lists, Power Query to consolidate.',
         'I wrote the PowerShell scripts that provision the site, the lists and the branding, and a simulation dataset.',
@@ -248,7 +248,7 @@ const writtenStudies: Record<string, PartialStudy> = {
       metrics: [{ label: 'Entities', value: '12' }],
     },
   },
-  'neemba-reports': {
+  reports: {
     start: '2026-05',
     end: '2026-06',
     environment: 'Python · pandas · openpyxl',
@@ -452,7 +452,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     FR: {
       role: 'Conception & développement fullstack',
       context:
-        'Je développe Tracker, l’application de gestion du parc d’équipements IT et de la flotte de Neemba Togo\u00a0: inventaire, affectations, audits, budgets et droits dans un seul outil.',
+        'Je développe Tracker, l’application de gestion du parc d’équipements IT et de la flotte\u00a0: inventaire, affectations, audits, budgets et droits dans un seul outil.',
       steps: [
         'Je structure les équipements, les utilisateurs et les emplacements.',
         'Je construis les parcours d’affectation et d’approbation.',
@@ -466,7 +466,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     EN: {
       role: 'Fullstack design & development',
       context:
-        'I’m developing Tracker, the IT asset and fleet management application of Neemba Togo: inventory, assignments, audits, budgets and rights in one tool.',
+        'I’m developing Tracker, the IT asset and fleet management application: inventory, assignments, audits, budgets and rights in one tool.',
       steps: [
         'I structure assets, users and locations.',
         'I build assignment and approval workflows.',

@@ -1,9 +1,9 @@
 [
   {
-    "title": "Simulateur de Couverture Wi-Fi - Neemba CAT Togo",
-    "slug": "simulateur-couverture-wifi-neemba-cat",
+    "title": "Simulateur de Couverture Wi-Fi",
+    "slug": "simulateur-couverture-wifi-cat",
     "tagline": "Simulateur web autonome pour visualiser et optimiser la couverture Wi-Fi sur plan.",
-    "description": "J’ai conçu un simulateur pour préparer la couverture Wi-Fi des bureaux, ateliers et hangars de Neemba Togo. Je peux placer les points d’accès sur un plan, annoter les murs, comparer les scénarios et exporter un rapport PDF.",
+    "description": "J’ai conçu un simulateur pour préparer la couverture Wi-Fi des bureaux, ateliers et hangars. Je peux placer les points d’accès sur un plan, annoter les murs, comparer les scénarios et exporter un rapport PDF.",
     "category": "Dashboard",
     "status": "Terminé",
     "duration": null,

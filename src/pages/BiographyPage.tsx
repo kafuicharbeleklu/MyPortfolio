@@ -82,7 +82,7 @@ export default function BiographyPage({
           <dl>
             <div>
               <dt>{fr ? 'Actuellement' : 'Currently'}</dt>
-              <dd>Neemba Togo</dd>
+              <dd>{fr ? 'Concessionnaire Caterpillar' : 'Caterpillar dealer'}</dd>
             </div>
             <div>
               <dt>{fr ? 'Basé à' : 'Based in'}</dt>
@@ -115,8 +115,8 @@ export default function BiographyPage({
             </p>
             <p>
               {fr
-                ? 'Chez Neemba Togo, mes responsabilités réunissent aujourd’hui administration des systèmes, infrastructure, support avancé, sécurité et pilotage IT. J’aime particulièrement transformer une difficulté opérationnelle en outil concret : suivi du matériel, automatisation du reporting ou supervision de la sécurité.'
-                : 'At Neemba Togo, my responsibilities now combine systems administration, infrastructure, advanced support, security and IT coordination. I especially enjoy turning an operational problem into a practical tool: asset tracking, reporting automation or security monitoring.'}
+                ? 'Mes responsabilités réunissent aujourd’hui administration des systèmes, infrastructure, support avancé, sécurité et pilotage IT. J’aime particulièrement transformer une difficulté opérationnelle en outil concret : suivi du matériel, automatisation du reporting ou supervision de la sécurité.'
+                : 'My responsibilities now combine systems administration, infrastructure, advanced support, security and IT coordination. I especially enjoy turning an operational problem into a practical tool: asset tracking, reporting automation or security monitoring.'}
             </p>
             <p>
               {fr

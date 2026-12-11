@@ -18,8 +18,8 @@ const examples = {
   },
   management: {
     project: 'tracker',
-    FR: ['Équipements & demandes', 'Neemba Tracker', 'Opérations traçables'],
-    EN: ['Assets & requests', 'Neemba Tracker', 'Traceable operations'],
+    FR: ['Équipements & demandes', 'Tracker', 'Opérations traçables'],
+    EN: ['Assets & requests', 'Tracker', 'Traceable operations'],
   },
   network: {
     project: 'wisignal',

@@ -1,6 +1,6 @@
-﻿# Neemba Tracker — Repository Guidelines
+﻿# Tracker — Repository Guidelines
 
-> Internal equipment & fleet tracking SPA for Neemba.
+> Internal equipment & fleet tracking SPA.
 
 ## Tech Stack
 
@@ -18,7 +18,7 @@
 ## Project Structure
 
 ```
-neemba-tracker-login/
+tracker-login/
 ├── index.html              # HTML entry point
 ├── index.tsx               # React root mount
 ├── index.css               # Global styles & MD3 design tokens

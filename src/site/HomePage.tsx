@@ -227,7 +227,7 @@ function HomePage({ lang }: PageProps) {
                     onClick={() => selectCase(index)}
                   >
                     <span className="sm-serif sm-case__name">{study.title[lang]}</span>
-                    <span className="sm-case__org">{study.org}</span>
+                    {study.org && <span className="sm-case__org">{study.org}</span>}
                   </button>
                   <div className="sm-case__inline">
                     {activeCase === index && <CaseDetail study={study} lang={lang} />}

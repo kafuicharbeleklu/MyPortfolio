@@ -1,10 +1,10 @@
-# Neemba Tracker
+# Tracker
 
-Internal equipment and fleet tracking single-page application for Neemba.
+Internal equipment and fleet tracking single-page application.
 
 ## Overview
 
-Neemba Tracker is a React + TypeScript web app used to:
+Tracker is a React + TypeScript web app used to:
 
 - Track equipment and fleet inventory
 - Manage assignments, approvals, audits, and locations
@@ -109,7 +109,7 @@ npm run qa:visual:update
 ## Project Structure
 
 ```text
-neemba-tracker-login/
+tracker-login/
 ├── App.tsx
 ├── index.tsx
 ├── index.css

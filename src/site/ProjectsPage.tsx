@@ -164,10 +164,17 @@ function ProjectsPage({ lang, restore }: PageProps) {
                     ) : (
                       <span className="sm-serif sm-prow__title">{project.title[lang]}</span>
                     )}
-                    <span className="sm-prow__org">
-                      {project.org[lang]}
-                      {depth && <strong> · {depth[lang]}</strong>}
-                    </span>
+                    {(project.org || depth) && (
+                      <span className="sm-prow__org">
+                        {project.org?.[lang]}
+                        {depth && (
+                          <strong>
+                            {project.org && ' · '}
+                            {depth[lang]}
+                          </strong>
+                        )}
+                      </span>
+                    )}
                   </span>
                   <span className="sm-cap sm-prow__year">{project.year}</span>
                   <span className="sm-cap sm-prow__cat">{project.category[lang]}</span>

@@ -1,9 +1,9 @@
 [
   {
-    "title": "Neemba Tracker",
-    "slug": "neemba-tracker",
+    "title": "Tracker",
+    "slug": "tracker",
     "tagline": "Internal dashboard for tracking IT assets, audits and spending.",
-    "description": "I’m developing Neemba Tracker to manage IT assets, assignments, approvals and audits. It integrates Azure AD, role-based access, PDF/CSV exports and a Node.js API for machine check-ins.",
+    "description": "I’m developing Tracker to manage IT assets, assignments, approvals and audits. It integrates Azure AD, role-based access, PDF/CSV exports and a Node.js API for machine check-ins.",
     "category": "Dashboard",
     "status": "In progress",
     "duration": "2 weeks",
