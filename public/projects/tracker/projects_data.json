@@ -55,9 +55,9 @@
     "challenges": "Je structure les modules pour garder une application lisible et des règles d’accès cohérentes. Les imports de factures et les remontées des machines demandent aussi des validations et un contrôle des doublons.",
     "learnings": "Ce projet m’apprend à concevoir des workflows métier, à gérer les permissions et à maintenir une interface cohérente sur ordinateur comme sur mobile.",
     "links": {
-      "github": "https://github.com/kafuicharbeleklu/Tracker",
+      "github": null,
       "live": null,
-      "demo": "https://kafuicharbeleklu.github.io/Tracker/"
+      "demo": null
     },
     "assets": {
       "screenshots": [
