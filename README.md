@@ -3,7 +3,11 @@
 Portfolio bilingue (FR/EN) de **Kafui Charbel Eklu**, technicien informatique à Lomé : réseaux,
 systèmes, cybersécurité et gouvernance des SI.
 
-Site public : `https://kafuicharbeleklu.github.io/MyPortfolio/`
+**Site public :** <https://kafuicharbeleklu.github.io/MyPortfolio/>
+
+*Bilingual portfolio (French and English) of Kafui Charbel Eklu, IT technician in Lomé: networks,
+systems, cybersecurity and IT governance. Built with React, TypeScript and Vite. 
+The site itself is available in English.*
 
 ## Le site « Sur mesure »
 
@@ -71,3 +75,7 @@ seule photo (le portrait).
 
 GitHub Pages, source « GitHub Actions » : `.github/workflows/deploy.yml` construit et publie à
 chaque push sur `main`, et exige le secret de dépôt `VITE_CHATBOT_API_URL`.
+
+## Droits
+
+© 2026 Kafui Charbel EKLU. Tous droits réservés.

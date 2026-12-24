@@ -55,9 +55,9 @@
     "challenges": "I’m organising the modules to keep the application clear and its access rules consistent. Invoice imports and machine check-ins also require validation and duplicate checks.",
     "learnings": "This project is teaching me to design business workflows, manage permissions and maintain a consistent interface across desktop and mobile.",
     "links": {
-      "github": "https://github.com/kafuicharbeleklu/Tracker",
+      "github": null,
       "live": null,
-      "demo": "https://kafuicharbeleklu.github.io/Tracker/"
+      "demo": null
     },
     "assets": {
       "screenshots": [

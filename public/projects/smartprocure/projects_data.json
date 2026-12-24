@@ -42,7 +42,7 @@
     "challenges": "J’ai encadré l’extraction IA avec un schéma JSON et des règles pour les devises, la TVA et les doublons. J’ai aussi optimisé le traitement des fichiers ; la gestion de la clé API côté client reste une limite du MVP.",
     "learnings": "J’ai appris à contrôler les résultats d’une extraction par IA et à présenter les données pour faciliter une décision d’achat.",
     "links": {
-      "github": "https://github.com/kafuicharbeleklu/SmartProcure.git",
+      "github": null,
       "live": "https://ai.studio/apps/dfe55992-d190-4541-9429-038257a6b650",
       "demo": null
     },

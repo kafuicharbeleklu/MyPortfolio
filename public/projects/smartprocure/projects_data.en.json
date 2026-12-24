@@ -42,7 +42,7 @@
     "challenges": "I constrained AI extraction with a JSON schema and rules for currencies, VAT and duplicates. I also optimised file processing; client-side API key handling remains an MVP limitation.",
     "learnings": "I learned to validate AI extraction results and present data to support purchasing decisions.",
     "links": {
-      "github": "https://github.com/kafuicharbeleklu/SmartProcure.git",
+      "github": null,
       "live": "https://ai.studio/apps/dfe55992-d190-4541-9429-038257a6b650",
       "demo": null
     },
