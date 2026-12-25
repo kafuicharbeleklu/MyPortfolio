@@ -1,10 +1,10 @@
-# Tracker
+# IRIS
 
 Internal equipment and fleet tracking single-page application.
 
 ## Overview
 
-Tracker is a React + TypeScript web app used to:
+IRIS is a React + TypeScript web app used to:
 
 - Track equipment and fleet inventory
 - Manage assignments, approvals, audits, and locations

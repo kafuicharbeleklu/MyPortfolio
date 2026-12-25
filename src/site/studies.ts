@@ -292,7 +292,7 @@ const writtenStudies: Record<string, PartialStudy> = {
         'J’ai repris les classeurs existants par import, avec les états imprimables, les utilisateurs et droits, et les sauvegardes.',
       ],
       decision:
-        'J’ai repris le système de design de Tracker pour que la clinique retrouve une interface déjà éprouvée.',
+        'J’ai repris le système de design d’IRIS pour que la clinique retrouve une interface déjà éprouvée.',
       result:
         'Un registre des immobilisations conforme au SYSCOHADA, installé sur place et utilisable hors ligne.',
     },
@@ -306,7 +306,7 @@ const writtenStudies: Record<string, PartialStudy> = {
         'I imported the existing workbooks, with printable statements, users and rights, and backups.',
       ],
       decision:
-        'I reused Tracker’s design system so that the clinic gets an interface already proven.',
+        'I reused IRIS’s design system so that the clinic gets an interface already proven.',
       result: 'A SYSCOHADA-compliant fixed-asset register, installed on site and usable offline.',
     },
   },
@@ -452,7 +452,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     FR: {
       role: 'Conception & développement fullstack',
       context:
-        'Je développe Tracker, l’application de gestion du parc d’équipements IT et de la flotte\u00a0: inventaire, affectations, audits, budgets et droits dans un seul outil.',
+        'Je développe IRIS, l’application de gestion du parc d’équipements IT et de la flotte\u00a0: inventaire, affectations, audits, budgets et droits dans un seul outil.',
       steps: [
         'Je structure les équipements, les utilisateurs et les emplacements.',
         'Je construis les parcours d’affectation et d’approbation.',
@@ -466,7 +466,7 @@ const writtenStudies: Record<string, PartialStudy> = {
     EN: {
       role: 'Fullstack design & development',
       context:
-        'I’m developing Tracker, the IT asset and fleet management application: inventory, assignments, audits, budgets and rights in one tool.',
+        'I’m developing IRIS, the IT asset and fleet management application: inventory, assignments, audits, budgets and rights in one tool.',
       steps: [
         'I structure assets, users and locations.',
         'I build assignment and approval workflows.',
