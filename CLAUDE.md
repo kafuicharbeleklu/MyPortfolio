@@ -32,12 +32,12 @@ npm run preview      # serve dist/ locally
 
 ## Architecture
 
-### Redesign in progress: `src/site/` is what renders
+### `src/site/` is the site
 
-`App.tsx` now lazy-loads `src/site/SiteRoot.tsx`, the "Sur mesure" redesign. It is self-contained:
+`App.tsx` lazy-loads `src/site/SiteRoot.tsx`, the "Sur mesure" design. It is self-contained:
 
 - `content.ts` holds all copy as `Record<Language, string>` values, plus the project list.
-- `site.css` is the only stylesheet loaded (`main.tsx` no longer imports `index.css`); classes are
+- `site.css` is the only stylesheet loaded; classes are
   prefixed `sm-`, tokens are `--sm-*`.
 - `SiteRoot` owns language (same `portfolio_lang` key) and a hash route (`navigation.ts`): the
   bare URL, `#` or `#top` shows `CoverPage` (the poster as a page of its own), `#/realisations`
@@ -136,61 +136,6 @@ screen-covering transitions with words. The only photo is the
 studio portrait of the Profil section (`public/media/profile/portrait-studio.*`, `.sm-portrait`);
 no project screenshots or other images.
 
-Everything described below (`usePortfolioModel`, `src/pages/`, `src/components/`, `index.css`, the
-lightbox, biography page and references section) is the previous site. It still compiles but is no
-longer mounted; it is kept until the redesign is validated, so do not extend it.
-
-### One hook builds the whole page tree (previous site)
-
-`main.tsx` → `App.tsx` → lazy `components/PortfolioRoot.tsx` → `hooks/usePortfolioModel.tsx`.
-
-`usePortfolioModel` (~2000 lines) is the real entry point for feature work. It owns all application
-state (language, routing, project search/filter/pagination, carousels, lightbox), derives the view
-data, and **returns the rendered JSX tree** as `content`, alongside `lang`, `setLang` and
-`isLightboxOpen`. `PortfolioRoot` only wraps that in `MotionConfig` and adds the reading-progress bar,
-the language toggle and the lazy chatbot button.
-
-Components in `src/pages/` and `src/components/sections/` are presentational: they take props from the
-hook and hold no shared state. New cross-page state belongs in the hook, not in a page.
-
-Module-level data in the same file: `projectCatalog` (project cards), `structuredProjectConfigs`
-(per-project detail metadata) and `curatedStudyIds`.
-
-### Routing is React state, not URLs
-
-`hooks/useLocalRouting.ts` holds `activePage` (`'main' | 'biography' | 'all-projects' | <project id>`)
-and `activeSection`. There is no router and no history integration: the URL never changes, and deep
-links / the browser back button do not navigate. Each page is rendered conditionally on `activePage`
-inside the hook.
-
-- `navigateToSection(id)` switches back to `'main'` if needed, then scrolls to the section after a
-  100 ms delay. Section ids are the fixed list `navigableSections` (`hero`, `about`, `skills`,
-  `parcours`, `formation`, `projets`, `refs`, `contact`) and must match the `<section id>` in the DOM;
-  an `IntersectionObserver` over `main section` keeps `activeSection` in sync while scrolling.
-- `showDetail(id)` remembers whether the user came from `'main'` or `'all-projects'` so that
-  `backFromDetail` returns to the right place.
-
-### Three kinds of project detail page
-
-A project id resolves to one of:
-
-1. **Curated case study** — id is in `curatedStudyIds` (`tracker`, `siem`, `automate`, `moov`,
-   `orabank`, `biasa`). Rendered by `pages/CaseStudyPage.tsx` from the card in `projectCatalog` plus the
-   hand-written FR/EN `studies` record inside that file. No JSON is fetched.
-2. **Structured page** — id is a key of `structuredProjectConfigs` and not curated. Rendered by
-   `renderStructuredProjectPage` inside the hook. `useProjectLoader` fetches
-   `public/projects/<slug>/projects_data.json` on first click (a JSON array; only element `[0]` is
-   used, typed as `StructuredProjectData`), caches it, and de-duplicates in-flight requests.
-3. **No detail page** — card only.
-
-`siem`, `moov`, `orabank` and `biasa` are also listed in `staticDetailPages` (`useLocalRouting.ts`),
-which is what makes them valid detail ids even though they have no `structuredProjectConfigs` entry.
-
-Adding a project: create `public/projects/<slug>/` (`projects_data.json`, `cover.*`, `screens/`,
-`diagrams/`, `exports/`), register the folder in `src/config/assets.ts`, add the card to
-`projectCatalog`, then either add a `structuredProjectConfigs` entry or add the id to
-`curatedStudyIds` with a matching `studies` entry in `CaseStudyPage.tsx`.
-
 ### Assets and the base path
 
 Production is served under `/MyPortfolio/` (`vite.config.ts`; override with `VITE_BASE_PATH`). Every
@@ -200,38 +145,20 @@ prefixes `import.meta.env.BASE_URL`. A hard-coded `/media/...` or `/projects/...
 
 ### Content and translations
 
-French-first, and every user-facing string needs both variants. Three patterns coexist:
-
-- `src/translations.ts` — `t[lang]` for UI and section copy.
-- `src/data.tsx` — `getSkillsData(lang)`, `getTimelineData(lang)`, `getFormationData(lang)`.
-- Inline `Record<Language, string>` fields (`{ FR, EN }`) on project cards and configs.
+French-first, and every user-facing string needs both variants: `Record<Language, string>` values
+(`{ FR, EN }`) in `src/site/content.ts` and `src/site/studies.ts`. `src/translations.ts` only holds the
+`Language` type.
 
 The language is stored in `localStorage` under `portfolio_lang`, falling back to the browser language.
 
 ### Styling
 
-All CSS lives in `src/index.css` (~8300 lines, no CSS framework or modules). It is layered
-chronologically and **later blocks deliberately override earlier ones**, so source order is part of the
-design:
-
-- The top of the file is the original design, with per-section blocks and breakpoint blocks.
-- `DESIGN SYSTEM AUDIT OVERRIDES`, `DESKTOP RESPONSIVENESS AUDIT` and the project-card variants
-  override that.
-- `STUDIO DESIGN SYSTEM` (from ~line 5515 to the end) is the current look: it redeclares the `:root`
-  tokens (`--studio-ink`, `--studio-paper`, `--studio-accent`, and remaps `--bg-main`, `--text-main`,
-  `--font-body`, … onto them), switches typography to Inter, and defines the `studio-*` classes scoped
-  under `.portfolio-studio`.
-
-Put new rules in or after the studio block and use the `studio-*` tokens and classes; a rule added
-higher up is likely to be overridden. Check for an existing later override before concluding that a
-style edit "does nothing".
-
-Animations use `motion/react`. `components/Reveal.tsx` is the standard scroll-in wrapper; anything
-custom should check `usePrefersReducedMotion`.
+All CSS lives in `src/site/site.css` (no CSS framework or modules), with the `--sm-*` tokens. Animations
+use `motion/react`; anything custom should check `usePrefersReducedMotion`.
 
 ### Chatbot
 
-`components/ChatbotButton.tsx` POSTs the message and history to `VITE_CHATBOT_API_URL` and shows a
+`src/site/Chatbot.tsx` POSTs the message and history to `VITE_CHATBOT_API_URL` and shows a
 fallback message when that variable is empty. `cloudflare-worker/worker.ts` is a separate deployable
 (not part of the Vite build) exposing `POST /api/chat`: it holds the `GEMINI_API_KEY` secret, enforces
 the `ALLOWED_ORIGINS` allowlist (update it if the public domain changes) and a limit of 10 requests per

@@ -33,16 +33,13 @@ src/site/            # le site rendu : SiteRoot, CoverPage, HomePage, ProjectsPa
                      # SiteHeader, SiteMenu, BriefDrawer, ProjectsBadge, Chatbot, MusicPlayer,
                      # companion.ts, content.ts, studies.ts
 src/config/assets.ts # chemins des assets publics (withBaseAsset préfixe le base path)
-src/hooks/           # useProjectLoader, usePrefersReducedMotion (le reste sert l'ancienne version)
+src/hooks/           # useProjectLoader, usePrefersReducedMotion
 public/projects/     # fiches techniques JSON (FR et EN) et exports PDF de chaque projet
 public/documents/cv/ # CV FR et EN
 tests/               # routage par hash, périodes et durées
 cloudflare-worker/   # worker.ts : POST /api/chat vers Gemini
 docs/                # revues et sources HTML des CV
 ```
-
-L'ancienne version (`src/hooks/usePortfolioModel.tsx`, `src/pages/`, `src/components/`,
-`src/index.css`) compile encore mais n'est plus montée.
 
 ## Commandes
 
