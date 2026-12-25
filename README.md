@@ -11,12 +11,14 @@ The site itself is available in English.*
 
 ## Le site « Sur mesure »
 
-- Une page d'entrée plein écran (l'affiche), quittée par une porte qui fait tomber un rideau.
+- Une page d'entrée plein écran (l'affiche), quittée par une porte : l'accueil s'ouvre en iris.
 - Un accueil en cinq scènes : Profil, Expertise, Réalisations, Parcours, Contact.
-- Un tiroir « En bref » (fiche de mesures) accessible depuis le bord droit de chaque page.
-- Un catalogue de 15 réalisations avec filtres, et une page par projet (étude de cas et fiche
+- Un tiroir « En bref » (fiche de mesures) accessible depuis le bord droit de chaque page, avec un
+  petit compagnon animé, dessiné sur canvas.
+- Un catalogue de réalisations avec filtres, et une page par projet (étude de cas et fiche
   technique chargée depuis `public/projects/<slug>/projects_data(.en).json`).
 - Thèmes clair et sombre, langue FR/EN persistante, mouvement réduit respecté.
+- Un lecteur de musique dans l'en-tête, partagé par toutes les pages.
 - Un assistant relayé par un Worker Cloudflare vers Gemini, avec repli par email.
 
 ## Stack
@@ -28,7 +30,8 @@ The site itself is available in English.*
 
 ```text
 src/site/            # le site rendu : SiteRoot, CoverPage, HomePage, ProjectsPage, ProjectPage,
-                     # SiteHeader, SiteMenu, BriefDrawer, ProjectsBadge, Chatbot, content.ts, studies.ts
+                     # SiteHeader, SiteMenu, BriefDrawer, ProjectsBadge, Chatbot, MusicPlayer,
+                     # companion.ts, content.ts, studies.ts
 src/config/assets.ts # chemins des assets publics (withBaseAsset préfixe le base path)
 src/hooks/           # useProjectLoader, usePrefersReducedMotion (le reste sert l'ancienne version)
 public/projects/     # fiches techniques JSON (FR et EN) et exports PDF de chaque projet
