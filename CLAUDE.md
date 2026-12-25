@@ -80,7 +80,7 @@ npm run preview      # serve dist/ locally
   (`interceptCoverLinks` in `SiteRoot`) and lands on its destination; the header has no seam on the
   cover and the home page (`.sm-header.is-seamless`).
 - Project cards carry no status labels (the user removed "en cours", "MVP", "Livré"); names are
-  exactly "Tracker" and "SmartProcure"; the lab works carry the years the user gave (api-python 2022, nextcloud,
+  exactly "IRIS" (id `tracker`, its former name, kept so that links still work) and "SmartProcure"; the lab works carry the years the user gave (api-python 2022, nextcloud,
   mail-server, pfsense and irc 2023, openvpn-mfa 2024). The Power BI dashboards (it-filiales,
   azure-infra, rh-groupe, finance-guinee, academy), reports and biasa-immo have written
   studies in `studies.ts` drawn from the user's work folder `C:UsersekluDownloadsI` (readable
