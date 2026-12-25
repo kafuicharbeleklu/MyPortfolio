@@ -1,6 +1,5 @@
 export const assetPaths = {
   backgroundMusic: 'media/music/duo-des-fleurs.mp3',
-  profilePortrait: 'media/profile/charbel-eklu.jpg',
   // studio portrait shown in the "Profil" section of the Sur mesure design
   studioPortrait: {
     jpg: 'media/profile/portrait-studio.jpg',
