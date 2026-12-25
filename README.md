@@ -78,4 +78,4 @@ chaque push sur `main`, et exige le secret de dépôt `VITE_CHATBOT_API_URL`.
 
 ## Droits
 
-© 2026 Kafui Charbel EKLU. Tous droits réservés.
+© 2026 Kafui Charbel EKLU. Tous droits réservés. Voir [LICENSE](LICENSE).
